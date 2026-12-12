@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manjaba · Manjar Artesanal de Haba Ecuatoriana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="brand" aria-label="Manjaba Inicio">
+        <span class="brand-badge">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 22V12M12 12C12 7 7 4 3 5c0 4 3 8 9 7ZM12 12c0-5 5-8 9-7 0 4-3 8-9 7Z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        Manjaba
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#beneficios">Nutrición</a>
+        <a href="#catalogo">Frascos y Combos</a>
+        <a href="#negocios">Comercios y Eventos</a>
+        <a href="#origen">Agro Ecuatoriano</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-cart" id="openCartBtn" type="button" aria-label="Abrir carrito">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 6h15l-1.5 9h-12z" stroke-linejoin="round"/>
+            <circle cx="9" cy="20" r="1.5"/>
+            <circle cx="18" cy="20" r="1.5"/>
+            <path d="M6 6L5 3H2" stroke-linecap="round"/>
+          </svg>
+          <span>Carrito</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="#catalogo" class="btn btn-primary">Pedir ahora</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">
+          <span>Innovación con haba ecuatoriana</span>
+        </div>
+        <h1>El sabor de siempre, reinventado con <em>haba ecuatoriana</em>.</h1>
+        <p class="lead">
+          Una alternativa cremosa, saludable y sorprendente. Elaborado con haba fresca seleccionada, rico en proteína vegetal, fibra, hierro, minerales y vitaminas B, impulsando el trabajo de pequeños agricultores locales.
+        </p>
+        <div class="hero-cta">
+          <a href="#catalogo" class="btn btn-primary">Explorar frascos y combos</a>
+          <a href="#negocios" class="btn btn-secondary">Cotizar para cafeterías o eventos</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <span class="trust-dot">✓</span>
+            <span>Proteína vegetal y fibra</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-dot">✓</span>
+            <span>Apoyo al agro ecuatoriano</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-dot">✓</span>
+            <span>Entrega a domicilio y mayoreo</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card">
+          <svg class="jar-illustration" viewBox="0 0 360 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración de frasco artesanal Manjaba con vainas de haba">
+            <!-- Sombra base -->
+            <ellipse cx="180" cy="292" rx="115" ry="16" fill="#E6DAC9"/>
+            <!-- Vaina de haba izquierda -->
+            <path d="M56 232C36 196 42 146 74 118C84 148 86 192 78 232C72 242 62 242 56 232Z" fill="#4E6E24"/>
+            <circle cx="67" cy="154" r="9" fill="#88B04B"/>
+            <circle cx="69" cy="182" r="10" fill="#88B04B"/>
+            <circle cx="67" cy="210" r="9" fill="#88B04B"/>
+            <!-- Frasco cuerpo -->
+            <rect x="104" y="88" width="152" height="192" rx="34" fill="#B85D14"/>
+            <rect x="114" y="96" width="132" height="176" rx="28" fill="#C96B1E"/>
+            <!-- Brillo vidrio -->
+            <path d="M124 114C124 106 130 102 138 102V256C130 256 124 250 124 242V114Z" fill="#E38B3C" opacity="0.55"/>
+            <!-- Tapa metálica / artesanal -->
+            <rect x="112" y="54" width="136" height="32" rx="12" fill="#3D571B"/>
+            <rect x="112" y="76" width="136" height="12" rx="4" fill="#2E4213"/>
+            <!-- Etiqueta frontal -->
+            <rect x="122" y="132" width="116" height="106" rx="16" fill="#FAF7F2"/>
+            <rect x="128" y="138" width="104" height="94" rx="12" stroke="#D8CBB8" stroke-width="1.5"/>
+            <text x="180" y="168" text-anchor="middle" fill="#4E6E24" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">100% ECUATORIANO</text>
+            <text x="180" y="194" text-anchor="middle" fill="#241E1A" font-family="Fraunces, serif" font-size="22" font-weight="700">Manjaba</text>
+            <text x="180" y="214" text-anchor="middle" fill="#8C430B" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="600">Manjar de Haba</text>
+            <!-- Cuchara con manjar a la derecha -->
+            <path d="M276 196C296 196 312 210 312 226C312 242 296 254 276 254C258 254 246 244 246 226C246 210 258 196 276 196Z" fill="#B85D14"/>
+            <path d="M274 204C288 204 300 213 300 225C300 236 288 244 274 244C262 244 254 236 254 225C254 213 262 204 274 204Z" fill="#DF8334"/>
+            <rect x="272" y="110" width="8" height="92" rx="4" transform="rotate(14 272 110)" fill="#9E958C"/>
+          </svg>
+
+          <div class="floating-pill top">
+            <strong>Proteína + Hierro + Fibra</strong>
+            Nutrición real en cada cucharada
+          </div>
+          <div class="floating-pill bottom">
+            <strong>De la cosecha a tu mesa</strong>
+            Haba fresca seleccionada
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUTRICIÓN Y PROPUESTA DE VALOR -->
+  <section id="beneficios">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Propuesta de valor</span>
+        <h2>Mucho más que un dulce: nutrición vegetal con identidad</h2>
+        <p>
+          Transformamos el haba ecuatoriana en un manjar suave y versátil pensado para familias, jóvenes y exploradores de nuevos sabores.
+        </p>
+      </div>
+
+      <div class="benefits-grid">
+        <article class="card">
+          <div class="card-icon">🌱</div>
+          <h3>Proteína y fibra vegetal</h3>
+          <p>Aprovecha el perfil nutricional natural del haba para ofrecer saciedad y energía equilibrada en desayunos y snacks.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">⚡</div>
+          <h3>Hierro, minerales y vitaminas B</h3>
+          <p>Aporta micronutrientes esenciales que convierten un antojo cotidiano en una alternativa funcional para toda la familia.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🥄</div>
+          <h3>Textura cremosa y sabor único</h3>
+          <p>Proceso de manufactura cuidada que logra un punto untable ideal para tostadas, repostería, frutas o cafés de especialidad.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🤝</div>
+          <h3>Impacto directo en el agro</h3>
+          <p>Cada frasco impulsa cadenas de comercio justo trabajando de la mano con pequeños productores de haba en Ecuador.</p>
+        </article>
+      </div>
+
+      <!-- INTERACTIVO: IDEAS DE USO -->
+      <div class="uses-box">
+        <div>
+          <span class="section-tag">Versatilidad en cocina</span>
+          <h3 style="font-size: 1.5rem; margin-bottom: 14px;">¿Cómo disfrutar Manjaba?</h3>
+          <div class="uses-tabs" role="tablist">
+            <button class="use-tab active" data-use="desayuno" type="button">Desayunos</button>
+            <button class="use-tab" data-use="reposteria" type="button">Repostería</button>
+            <button class="use-tab" data-use="cafeteria" type="button">Cafeterías</button>
+            <button class="use-tab" data-use="snack" type="button">Snack saludable</button>
+          </div>
+          <p id="useDescription" style="color: var(--muted); max-width: 52ch;">
+            Úntalo sobre pan artesanal tibio, panqueques de avena o waffles. Su dulzor equilibrado acompaña perfecto el café de la mañana sin resultar empalagoso.
+          </p>
+        </div>
+        <div class="use-highlight" id="useHighlight">
+          <strong id="useTitle">Maridaje recomendado: Tostadas + fruta fresca</strong>
+          <span id="useTip" style="font-size: 0.9rem; color: var(--muted);">Combina 1 cucharada de Manjaba con rodajas de banano o fresas para un desayuno alto en fibra y proteína vegetal.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO B2C: FRASCOS Y COMBOS -->
+  <section id="catalogo" style="background: var(--surface-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Venta directa</span>
+        <h2>Elige tu frasco o combo Manjaba</h2>
+        <p>
+          Pide para tu hogar con entrega a domicilio y seguimiento postventa. Selecciona tus productos y arma tu pedido en segundos.
+        </p>
+      </div>
+
+      <div class="products-grid">
+        <article class="product-card">
+          <span class="product-badge">Clásico · 250 g</span>
+          <h3>Frasco Manjaba Original</h3>
+          <p>Nuestra receta insignia de manjar cremoso de haba ecuatoriana, lista para untar o acompañar tus postres.</p>
+          <div class="product-meta">
+            <div>
+              <span class="price">$4.50</span>
+              <span class="price-note">Unidad · 250 g</span>
+            </div>
+            <button class="btn btn-primary add-to-cart" data-id="orig-250" data-name="Frasco Manjaba Original (250g)" data-price="4.50" type="button">
+              + Agregar
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <span class="product-badge">Familiar · 500 g</span>
+          <h3>Frasco Familiar Rendidor</h3>
+          <p>Ideal para hogares que disfrutan Manjaba en desayunos, loncheras escolares y recetas caseras toda la semana.</p>
+          <div class="product-meta">
+            <div>
+              <span class="price">$8.20</span>
+              <span class="price-note">Unidad · 500 g</span>
+            </div>
+            <button class="btn btn-primary add-to-cart" data-id="fam-500" data-name="Frasco Familiar (500g)" data-price="8.20" type="button">
+              + Agregar
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <span class="product-badge">Combo Ahorro</span>
+          <h3>Combo Dúo Explorador</h3>
+          <p>2 frascos de 250 g para compartir en casa o regalar a alguien que ama descubrir sabores locales saludables.</p>
+          <div class="product-meta">
+            <div>
+              <span class="price">$8.50</span>
+              <span class="price-note">2 × 250 g</span>
+            </div>
+            <button class="btn btn-primary add-to-cart" data-id="combo-duo" data-name="Combo Dúo Explorador (2x250g)" data-price="8.50" type="button">
+              + Agregar
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <span class="product-badge">Pack Degustación</span>
+          <h3>Pack Familia &amp; Amigos</h3>
+          <p>3 frascos de 250 g + guía digital de recetas saludables con manjar de haba para desayunos y postres.</p>
+          <div class="product-meta">
+            <div>
+              <span class="price">$12.50</span>
+              <span class="price-note">3 × 250 g + Recetario</span>
+            </div>
+            <button class="btn btn-primary add-to-cart" data-id="pack-3" data-name="Pack Familia & Amigos (3x250g)" data-price="12.50" type="button">
+              + Agregar
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN B2B: MAYOREO Y PEDIDOS PERSONALIZADOS -->
+  <section id="negocios">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Comercios y Eventos</span>
+        <h2>Lleva Manjaba a tu cafetería, tienda o evento</h2>
+        <p>
+          Contamos con líneas de abastecimiento por mayoreo y presentaciones personalizadas para regalos corporativos o celebraciones.
+        </p>
+      </div>
+
+      <div class="b2b-grid">
+        <div class="b2b-info">
+          <div class="b2b-block">
+            <span class="section-tag">Mayoreo B2B</span>
+            <h3>Tiendas, minimarkets y cafeterías</h3>
+            <p style="color: var(--muted);">
+              Diferencia tu vitrina o carta de repostería con un insumo innovador de origen ecuatoriano. Entregamos lotes con control de calidad, márgenes competitivos y material informativo para tus clientes.
+            </p>
+            <ul class="b2b-list">
+              <li>Presentaciones comerciales y formato institucional para cocina</li>
+              <li>Degustaciones coordinadas para puntos de venta aliados</li>
+              <li>Reposición planificada y atención personalizada directa</li>
+            </ul>
+          </div>
+
+          <div class="b2b-block">
+            <span class="section-tag">Personalizados</span>
+            <h3>Eventos y regalos corporativos</h3>
+            <p style="color: var(--muted);">
+              Sorprende en ferias, lanzamientos, bodas o detalles empresariales con mini frascos etiquetados con la identidad de tu evento o marca.
+            </p>
+            <ul class="b2b-list">
+              <li>Etiqueta personalizada con tu logotipo o mensaje</li>
+              <li>Pedidos desde 15 unidades con entrega programada</li>
+            </ul>
+          </div>
+        </div>
+
+        <form class="quote-form" id="quoteForm">
+          <h3>Solicita tu cotización rápida</h3>
+          <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 16px;">
+            Cuéntanos qué necesitas y te respondemos con precios por volumen y tiempos de entrega.
+          </p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="qName">Nombre o empresa *</label>
+              <input id="qName" type="text" placeholder="Ej. Café Andino / Ana Pérez" required />
+            </div>
+            <div class="form-group">
+              <label for="qType">Tipo de pedido *</label>
+              <select id="qType" required>
+                <option value="Mayoreo para tienda o cafetería">Mayoreo (Tienda / Cafetería)</option>
+                <option value="Pedido personalizado para evento">Evento / Regalo corporativo</option>
+                <option value="Degustación para punto de venta">Solicitar degustación comercial</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="qQty">Cantidad estimada *</label>
+              <select id="qQty" required>
+                <option value="12 - 24 frascos">12 a 24 frascos</option>
+                <option value="25 - 50 frascos">25 a 50 frascos</option>
+                <option value="Más de 50 frascos / formato granel">Más de 50 frascos / formato granel</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="qContact">WhatsApp o Correo *</label>
+              <input id="qContact" type="text" placeholder="Ej. 099 123 4567" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="qNotes">Detalles adicionales (ciudad, fecha o presentación)</label>
+            <textarea id="qNotes" rows="3" placeholder="Indícanos tu ciudad, fecha del evento o si requieres etiquetas personalizadas..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-green" style="width: 100%;">Enviar solicitud de cotización</button>
+          <div class="form-feedback" id="quoteFeedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORIGEN AGRÍCOLA Y MODELO DE CONFIANZA -->
+  <section id="origen" style="padding-top: 20px;">
+    <div class="container">
+      <div class="origin-banner">
+        <div>
+          <span class="section-tag">Origen y Trazabilidad</span>
+          <h2>Del campo ecuatoriano a una manufactura responsable</h2>
+          <p style="color: var(--muted); max-width: 58ch;">
+            Trabajamos directamente con pequeños agricultores locales para seleccionar haba fresca de alta calidad. Cada lote pasa por procesos estandarizados de cocción, control de textura y envasado seguro, respaldado por seguimiento postventa para mejorar continuamente.
+          </p>
+        </div>
+        <div class="origin-stats">
+          <div class="stat-box">
+            <strong>100%</strong>
+            <span>Haba fresca seleccionada de productores locales</span>
+          </div>
+          <div class="stat-box">
+            <strong>360°</strong>
+            <span>Atención directa, degustaciones y encuestas postventa</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand" style="color: #FFFFFF; margin-bottom: 10px;">
+          <span class="brand-badge">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M12 22V12M12 12C12 7 7 4 3 5c0 4 3 8 9 7ZM12 12c0-5 5-8 9-7 0 4-3 8-9 7Z" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          Manjaba
+        </div>
+        <p style="max-width: 38ch; font-size: 0.92rem;">
+          Innovación alimentaria con haba ecuatoriana. Nutrición vegetal, sabor artesanal e impulso directo al agro local.
+        </p>
+      </div>
+      <div>
+        <h4>Canales de Venta</h4>
+        <ul>
+          <li><a href="#catalogo">Tienda online y entrega a domicilio</a></li>
+          <li><a href="#negocios">Tiendas, supermercados y ferias</a></li>
+          <li><a href="#negocios">Eventos y regalos corporativos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Atención y Postventa</h4>
+        <ul>
+          <li><a href="#beneficios">Información nutricional</a></li>
+          <li><a href="#origen">Alianzas con agricultores</a></li>
+          <li><a href="#negocios">Solicitar degustación</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Manjaba Ecuador · Todos los derechos reservados.</span>
+      <span>Hecho con haba ecuatoriana · Modelo sostenible</span>
+    </div>
+  </footer>
+
+  <!-- DRAWER CARRITO -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrito de pedidos">
+    <div class="drawer-head">
+      <h3>Tu pedido Manjaba</h3>
+      <button class="close-btn" id="closeCartBtn" type="button" aria-label="Cerrar carrito">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer"></div>
+    <div class="drawer-foot">
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">$0.00</span>
+      </div>
+      <div class="summary-row">
+        <span>Envío estimado</span>
+        <span id="cartShipping">$2.00</span>
+      </div>
+      <div class="summary-row total">
+        <span>Total</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="btn btn-primary" id="checkoutBtn" style="width: 100%; margin-top: 10px;" type="button">
+        Confirmar pedido a domicilio
+      </button>
+      <div class="form-feedback" id="orderFeedback" style="margin-top: 10px;"></div>
+    </div>
+  </aside>
+
+  <script>
+    // 1. Interactividad de usos culinarios
+    const usesData = {
+      desayuno: {
+        desc: "Úntalo sobre pan artesanal tibio, panqueques de avena o waffles. Su dulzor equilibrado acompaña perfecto el café de la mañana sin resultar empalagoso.",
+        title: "Maridaje recomendado: Tostadas + fruta fresca",
+        tip: "Combina 1 cucharada de Manjaba con rodajas de banano o fresas para un desayuno alto en fibra y proteína vegetal."
+      },
+      reposteria: {
+        desc: "Úsalo como relleno de alfajores, crepes, tartaletas o cobertura para brownies. Mantiene una textura cremosa estable al hornear o enfriar.",
+        title: "Tip de repostería: Relleno cremoso sin exceso de azúcar",
+        tip: "Aporta cuerpo y notas tostadas naturales ideales para postres caseros y saludables."
+      },
+      cafeteria: {
+        desc: "Ideal para cartas de cafeterías de especialidad: acompaña croissants, bowls de yogur o utilízalo como base para bebidas dulces artesanales.",
+        title: "Para tu menú: Diferenciador local con historia",
+        tip: "Destaca en tu carta un ingrediente 100% ecuatoriano que apoya a pequeños agricultores."
+      },
+      snack: {
+        desc: "Disfrútalo directo a cucharadas después de entrenar o como dip con gajos de manzana verde, frutos secos o galletas integrales.",
+        title: "Energía práctica: Hierro y vitaminas del complejo B",
+        tip: "Una opción nutritiva para estudiantes y jóvenes que buscan energía real entre clases o trabajo."
+      }
+    };
+
+    document.querySelectorAll(".use-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".use-tab").forEach(t => t.classList.remove("active"));
+        tab.classList.add("active");
+        const data = usesData[tab.dataset.use];
+        document.getElementById("useDescription").textContent = data.desc;
+        document.getElementById("useTitle").textContent = data.title;
+        document.getElementById("useTip").textContent = data.tip;
+      });
+    });
+
+    // 2. Carrito de compras interactivo
+    const cart = {};
+    const drawer = document.getElementById("cartDrawer");
+    const backdrop = document.getElementById("cartBackdrop");
+
+    function openCart() {
+      drawer.classList.add("open");
+      backdrop.classList.add("open");
+    }
+
+    function closeCart() {
+      drawer.classList.remove("open");
+      backdrop.classList.remove("open");
+    }
+
+    document.getElementById("openCartBtn").addEventListener("click", openCart);
+    document.getElementById("closeCartBtn").addEventListener("click", closeCart);
+    backdrop.addEventListener("click", closeCart);
+
+    function renderCart() {
+      const container = document.getElementById("cartItemsContainer");
+      const items = Object.values(cart);
+      const totalQty = items.reduce((acc, item) => acc + item.qty, 0);
+      document.getElementById("cartCount").textContent = totalQty;
+
+      if (items.length === 0) {
+        container.innerHTML = '<div class="empty-cart">Aún no has agregado frascos o combos.<br/>Explora nuestro catálogo para armar tu pedido.</div>';
+        document.getElementById("cartSubtotal").textContent = "$0.00";
+        document.getElementById("cartShipping").textContent = "$0.00";
+        document.getElementById("cartTotal").textContent = "$0.00";
+        return;
+      }
+
+      let subtotal = 0;
+      container.innerHTML = items.map(item => {
+        subtotal += item.price * item.qty;
+        return `
+          <div class="cart-item">
+            <div>
+              <strong>${item.name}</strong>
+              <span>$${item.price.toFixed(2)} c/u</span>
+            </div>
+            <div class="qty-controls">
+              <button class="qty-btn" type="button" onclick="updateQty('${item.id}', -1)">−</button>
+              <strong>${item.qty}</strong>
+              <button class="qty-btn" type="button" onclick="updateQty('${item.id}', 1)">+</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      const shipping = subtotal >= 15 ? 0 : 2.00;
+      const total = subtotal + shipping;
+      document.getElementById("cartSubtotal").textContent = `$${subtotal.toFixed(2)}`;
+      document.getElementById("cartShipping").textContent = shipping === 0 ? "Gratis" : `$${shipping.toFixed(2)}`;
+      document.getElementById("cartTotal").textContent = `$${total.toFixed(2)}`;
+    }
+
+    window.updateQty = function(id, delta) {
+      if (!cart[id]) return;
+      cart[id].qty += delta;
+      if (cart[id].qty <= 0) delete cart[id];
+      renderCart();
+    };
+
+    document.querySelectorAll(".add-to-cart").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const { id, name, price } = btn.dataset;
+        if (!cart[id]) {
+          cart[id] = { id, name, price: parseFloat(price), qty: 0 };
+        }
+        cart[id].qty += 1;
+        document.getElementById("orderFeedback").style.display = "none";
+        renderCart();
+        openCart();
+      });
+    });
+
+    document.getElementById("checkoutBtn").addEventListener("click", () => {
+      const items = Object.values(cart);
+      const feedback = document.getElementById("orderFeedback");
+      if (items.length === 0) {
+        feedback.style.display = "block";
+        feedback.textContent = "Agrega al menos un frasco o combo antes de confirmar.";
+        return;
+      }
+      const summary = items.map(i => `${i.qty}x ${i.name}`).join(", ");
+      feedback.style.display = "block";
+      feedback.innerHTML = `<strong>¡Pedido listo para despacho!</strong><br/>Resumen: ${summary}. Un asesor coordinará tu entrega y seguimiento postventa.`;
+    });
+
+    // 3. Formulario de cotización B2B / Eventos
+    document.getElementById("quoteForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("qName").value.trim();
+      const type = document.getElementById("qType").value;
+      const qty = document.getElementById("qQty").value;
+      const contact = document.getElementById("qContact").value.trim();
+
+      const fb = document.getElementById("quoteFeedback");
+      fb.style.display = "block";
+      fb.innerHTML = `<strong>¡Solicitud recibida, ${name}!</strong><br/>Preparamos tu propuesta de <em>${type}</em> (${qty}) y te contactaremos pronto al <strong>${contact}</strong>.`;
+      e.target.reset();
+    });
+
+    renderCart();
+  </script>
+</body>
+</html>
